@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicApp.Data", "ClinicApp.Data\ClinicApp.Data.csproj", "{C6E3C31D-9C93-4D70-9787-8C6C78BC15E4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicApp.UI", "ClinicApp.UI\ClinicApp.UI.csproj", "{14DC3CA7-4BA8-4F82-BF78-C89E28BFA1C3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6E3C31D-9C93-4D70-9787-8C6C78BC15E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6E3C31D-9C93-4D70-9787-8C6C78BC15E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6E3C31D-9C93-4D70-9787-8C6C78BC15E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6E3C31D-9C93-4D70-9787-8C6C78BC15E4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14DC3CA7-4BA8-4F82-BF78-C89E28BFA1C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14DC3CA7-4BA8-4F82-BF78-C89E28BFA1C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14DC3CA7-4BA8-4F82-BF78-C89E28BFA1C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14DC3CA7-4BA8-4F82-BF78-C89E28BFA1C3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {908D297C-477C-4E70-B6A4-B08D2C6268C1}
+	EndGlobalSection
+EndGlobal
